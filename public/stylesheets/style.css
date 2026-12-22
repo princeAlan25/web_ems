@@ -1,0 +1,12 @@
+body {
+    min-height: 100vh;
+}
+
+.card {
+    border: 0;
+}
+
+.table th,
+.table td {
+    white-space: nowrap;
+}
